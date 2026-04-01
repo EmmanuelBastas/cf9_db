@@ -1,0 +1,92 @@
+ART DATA BASE
+-------------
+
+Entities
+--------
+
+1. Artwork
+2. Artist
+3. Exhibition
+4. Organizer
+5. Category
+6. Material
+7. Theme
+8. Exhibition_Artwork
+9. Artwork_Material
+10. Artwork_Theme
+
+----------------
+1. Artwork
+
+- ArtworkID
+- Title
+- CreationYear
+- Height 
+- Width
+- Depth
+- Price
+- ArtistID
+- MaterialID
+- CategoryID
+- ThemeID
+----------------
+2. Artist
+
+- ArtistID
+- Full Name
+- Quality
+- Gender
+- BirthYear
+- BirthPlace
+----------------
+3. Exhibition
+
+- ExhibitionID
+- Title
+- StartDate
+- EndDate
+- Place
+- Type
+----------------
+4. Organizer
+
+- OrganizerID
+- Name
+- Place
+- CreationYear
+- WebPageAddress
+----------------
+5. Category
+
+- CategoryID
+- Name
+----------------
+6. Material
+
+- MaterialID
+- Name
+----------------
+7. Theme
+
+- ThemeID
+- Name
+----------------
+8. Exhibition_Artwork
+
+- ExhibitionID
+- ArtworkID
+----------------
+9. Exhibition_Organizer
+
+- ExhibitionID
+- OrganizerID
+----------------
+9. Artwork_Material
+
+- ArtworkID
+- MaterialID
+----------------
+10. Artwork_Theme
+
+- ArtworkID
+- ThemeID

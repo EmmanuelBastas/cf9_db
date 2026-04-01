@@ -1,0 +1,14 @@
+CREATE VIEW V1 AS
+SELECT *
+	FROM Branches;
+
+SELECT *
+	FROM V1;
+
+UPDATE V1
+	SET Assets = 1111
+	WHERE BranchID = 100;
+
+
+SELECT *
+	FROM Branches;
